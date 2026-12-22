@@ -1,0 +1,6 @@
+{
+  "name": "Urjavriksh",
+  "description": "Urjavriksh (ऊर्जा वृक्ष) — Indian LiFePO4 lithium battery and solar energy store with warranty verification, backup calculator, and WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

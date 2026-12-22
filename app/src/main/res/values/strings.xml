@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Urjavriksh</string>
+    <string name="brand_hindi">ऊर्जा वृक्ष</string>
+    <string name="brand_website">www.urjavriksh.com</string>
+    <string name="brand_hq">Kashipur, Udham Singh Nagar, Uttarakhand, India</string>
+    <string name="cd_brand_logo">Urjavriksh logo</string>
+    <string name="cd_admin_panel">Open Store Admin Panel</string>
+    <string name="cd_search_products">Search products</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_product_image">Product photograph</string>
+    <string name="cd_zoom_image">Zoom product image</string>
+    <string name="cd_close_dialog">Close dialog</string>
+    <string name="cd_remove_item">Remove item from cart</string>
+    <string name="cd_decrease_qty">Decrease quantity</string>
+    <string name="cd_increase_qty">Increase quantity</string>
+    <string name="cd_scan_qr">Scan warranty QR code</string>
+</resources>
